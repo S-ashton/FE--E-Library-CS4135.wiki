@@ -1,8 +1,3 @@
-# Backend Contract
-
-This document describes the API contract expected by the frontend in this repository.  
-It is a consumer-side contract (frontend expectations), so backend behavior should match this unless intentionally revised.
-
 ## Base URL and Transport
 
 - Base URL is provided by env var: `VITE_API_BASE_URL`
