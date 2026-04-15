@@ -12,6 +12,7 @@ This project is a React + TypeScript client for browsing books, borrowing/return
 - [[State-Management-and-API-Integration]]
 - [[Testing-and-CI]]
 - [[Feature-Guide-by-Role]]
+- [[Backend-Contracts]]
 
 ## Tech Stack
 
