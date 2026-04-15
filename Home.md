@@ -1,12 +1,28 @@
-Welcome to the Frontend E-Library wiki!
+# E-Library Frontend Wiki
 
-## This Wiki contains information and documentation on:
-- [Project Description](https://github.com/S-ashton/FE--E-Library-CS4135/wiki/Project-Description)
-- [Project Requirements](https://github.com/S-ashton/FE--E-Library-CS4135/wiki/Project-Requirements)
-- [Development Workflow](https://github.com/S-ashton/FE--E-Library-CS4135/wiki/Development-Workflow)
-- [Frontend](https://github.com/S-ashton/FE--E-Library-CS4135/wiki/Frontend)
-- [Backend](https://github.com/S-ashton/BE--E-Library-CS4135/wiki/Backend)
+Welcome to the frontend wiki for **E-Library**.
 
+This project is a React + TypeScript client for browsing books, borrowing/returning titles, managing catalogue entries, and handling role-based access for users, staff, and admins.
 
+## Quick Links
 
-Software and tools used and their versions will also be added once they are decided upon.
+- [[Getting-Started]]
+- [[Architecture-Overview]]
+- [[Routing-and-Access-Control]]
+- [[State-Management-and-API-Integration]]
+- [[Testing-and-CI]]
+- [[Feature-Guide-by-Role]]
+
+## Tech Stack
+
+- React (Vite) + TypeScript
+- Redux Toolkit
+- React Router
+- Axios
+- Vitest + Testing Library
+- ESLint
+
+## Repository Scope
+
+This repository is **frontend only**.  
+It connects to a separate backend API via `VITE_API_BASE_URL`.
