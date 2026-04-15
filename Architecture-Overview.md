@@ -1,9 +1,3 @@
-
----
-
-## `Architecture-Overview.md`
-
-```md
 # Architecture Overview
 
 ## High-Level Structure
